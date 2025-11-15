@@ -1,0 +1,56 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "IoT Edge Supervisor - Metrics",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "Temperature",
+        "targets": [
+          {
+            "measurement": "sensor_readings",
+            "fields": [
+              "temp"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "graph",
+        "title": "Humidity",
+        "targets": [
+          {
+            "measurement": "sensor_readings",
+            "fields": [
+              "hum"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "graph",
+        "title": "Vibration RMS",
+        "targets": [
+          {
+            "measurement": "sensor_readings",
+            "fields": [
+              "vib_rms"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "graph",
+        "title": "Anomaly (0/1)",
+        "targets": [
+          {
+            "measurement": "sensor_readings",
+            "fields": [
+              "anomaly"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
